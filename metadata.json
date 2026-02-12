@@ -1,0 +1,7 @@
+{
+  "name": "HealthFlow",
+  "description": "A comprehensive healthcare platform for doctors and patients with AI-powered dietary insights and clinical management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
